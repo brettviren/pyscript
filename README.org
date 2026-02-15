@@ -1,0 +1,7 @@
+#+title: pyscript
+
+Little helper to make Python scripts
+
+#+begin_example
+pyscript path/to/script dep1 dep2 [...]
+#+end_example
